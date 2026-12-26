@@ -77,10 +77,25 @@ Researchers interested in reproducing or adapting the MOSAIC system should consu
 
 The firmware programs are provided as the versions used during experimental validation. Any modifications or adaptations should be documented separately to preserve the traceability of the original implementation.
 
-## Acknowledgments
-
-This project was developed in the context of academic research at São Paulo State University (UNESP), Brazil.
-
 ## License
 
-License information will be provided in this repository.
+MOSAIC is distributed under two open licenses, according to the type of material:
+
+- **Arduino firmware:** [MIT License](LICENSE).
+- **Documentation, diagrams and schematics:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DOCUMENTATION).
+
+You are free to use, modify and redistribute the materials under the terms of their respective licenses. Appropriate attribution and preservation of license notices are required.
+
+## How to Cite
+
+If you use MOSAIC in your research, please cite this repository and, when available, the associated scientific publication.
+
+Citation metadata are provided in [`CITATION.cff`](CITATION.cff).
+
+## Acknowledgments
+
+## Acknowledgments
+
+The general concept of developing a synchronization system emerged through discussions with Fabio Augusto Barbieri and Carlos Augusto Kalva-Filho, whose contributions helped shape the initial idea of MOSAIC.
+
+The technical development, implementation and experimental validation of MOSAIC were carried out by Antonio Henrique Ximenes de Andrade.
