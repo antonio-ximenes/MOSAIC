@@ -1,12 +1,14 @@
 cff-version: 1.2.0
 message: "If you use MOSAIC in your research, please cite this repository and the associated scientific publication."
 title: "MOSAIC: An Arduino-based system for synchronizing independent EEG, EMG and fNIRS signals"
-authors:
+ authors:
   - family-names: Andrade
     given-names: Antonio Henrique Ximenes de
-    affiliation: "São Paulo State University (UNESP), Graduate Program in Movement Sciences"
-type: software
-version: 1.0.0
+    affiliation: "São Paulo State University (UNESP)"
+  - family-names: Barbieri
+    given-names: Fabio Augusto
+    affiliation: "São Paulo State University (UNESP)"
+version: 1.0.1
 date-released: 2026
 license: MIT
 repository-code: "https://github.com/antonio-ximenes/MOSAIC"
@@ -19,3 +21,6 @@ keywords:
   - open-source hardware
   - neuroscience
   - biomechanics
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25666942"
